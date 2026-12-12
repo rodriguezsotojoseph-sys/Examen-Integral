@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKzone | Contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="col">
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-lightning-charge-fill"></i> KICKzone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill"></i> NOSOTROS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="contacto.html"><i class="bi bi-envelope-fill"></i> CONTACTOS</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-tags-fill"></i> OTROS
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="blog.html">BLOG</a></li>
+                    <li><a class="dropdown-item" href="noticias.html">NOTICIA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="tienda.html">TIENDA</a></li>
+                  </ul>
+                </li>
+                
+              </ul>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar"/>
+                <button class="btn btn-outline-success" type="submit"><i class="bi bi-search"></i> Buscar</button>
+              </form>
+            </div>
+          </div>
+        </nav>
+            
+                <div class="container my-5">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-md-8">
+                    <h1 class="fw-bold text-uppercase">Contáctanos</h1>
+                    <p class="lead">¿Tienes alguna duda o consulta sobre nuestra marca? Escríbenos aquí.</p>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                
+                <div class="col-12 col-md-7 mb-4">
+                    <h2>Envíanos un mensaje</h2>
+                    <form class="needs-validation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Ana Torres" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo" placeholder="user@dominio.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="motivo" class="form-label">Motivo de consulta</label>
+                                <select class="form-select" id="motivo" name="motivo" required>
+                                    <option value="" selected disabled>Seleccione una opción...</option>
+                                    <option value="sedes">Sedes</option>
+                                    <option value="precio">Precio</option>
+                                    <option value="produccion">Producción</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terminos" required>
+                                    <label class="form-check-label" for="terminos">Acepto los términos y condiciones.</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-success"><i class="bi bi-send-fill"></i> Enviar consulta</button>
+                                <button type="reset" class="btn btn-outline-danger"><i class="bi bi-eraser-fill"></i> Limpiar</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                
+                <div class="col-12 col-md-5">
+                    <h2>Información de la tienda</h2>
+                    <p><i class="bi bi-geo-alt-fill"></i> <strong>Dirección:</strong> Av. Ejemplo 123, Lima</p>
+                    <p><i class="bi bi-telephone-fill"></i> <strong>Teléfono:</strong> (01) 123-4567</p>
+                    <p><i class="bi bi-clock-fill"></i> <strong>Horario:</strong> Lun - Sáb 10:00 a.m. a 8:00 p.m.</p>
+                    <img src="img/muestra.jpg" class="img-fluid rounded mt-3" alt="Clienta mirando zapatillas en la tienda">
+                    <h3 class="h5 mt-4">Horarios de atención</h3>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead class="table-dark">
+                                <tr><th>Día</th><th>Horario</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Lunes - Viernes</td><td>10:00 a.m. - 8:00 p.m.</td></tr>
+                                <tr><td>Sábado</td><td>10:00 a.m. - 8:00 p.m.</td></tr>
+                                <tr><td>Domingo</td><td>Cerrado</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-12">
+                    <h3 class="h5">Cómo llegar</h3>
+                    <div class="ratio ratio-16x9">
+                        <iframe src="https://www.google.com/maps?q=Lima,+Peru&output=embed" title="Mapa de ubicación de KICKzone" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+    
+    <footer class="bg-secondary text-white text-center p-3 mt-5">
+        <i class="bi bi-lightning-charge-fill"></i> KICKzone — Todos los derechos reservados
+    </footer>
+
+    <div class="modal fade" id="modalConfirmacion" tabindex="-1" aria-labelledby="modalConfirmacionLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalConfirmacionLabel">¡Mensaje enviado!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por escribirnos. Recibimos tu consulta y te responderemos pronto.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+        (() => {
+            'use strict'
+            const forms = document.querySelectorAll('.needs-validation')
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    event.preventDefault()
+                    event.stopPropagation()
+                    if (form.checkValidity()) {
+                        new bootstrap.Modal(document.getElementById('modalConfirmacion')).show()
+                        form.reset()
+                        form.classList.remove('was-validated')
+                    } else {
+                        form.classList.add('was-validated')
+                    }
+                }, false)
+            })
+        })()
+    </script>
+    
+</body>
+</html>

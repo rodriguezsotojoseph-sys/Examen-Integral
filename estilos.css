@@ -1,0 +1,12 @@
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+.card-img-top {
+    height: 260px;
+    object-fit: cover;
+}
+
+.img-flotante {
+    max-width: 280px;
+}

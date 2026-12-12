@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KICKzone | Tienda</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-lightning-charge-fill"></i> KICKzone</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html"><i class="bi bi-house-fill"></i> INICIO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill"></i> NOSOTROS</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="contacto.html"><i class="bi bi-envelope-fill"></i> CONTACTOS</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="bi bi-tags-fill"></i> OTROS
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="blog.html">BLOG</a></li>
+                    <li><a class="dropdown-item" href="noticias.html">NOTICIA</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="tienda.html">TIENDA</a></li>
+                  </ul>
+                </li>
+                
+              </ul>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Buscar"/>
+                <button class="btn btn-outline-success" type="submit"><i class="bi bi-search"></i> Buscar</button>
+              </form>
+            </div>
+            </div>
+            </nav>
+
+            <div class="container my-5">
+                    <div class="row justify-content-center text-center">
+                        <div class="col-12 col-md-8">
+                            <h1 class="fw-bold text-uppercase">Nuestros productos</h1>
+                            <p class="lead">Elige tu categoría y encuentra tu par ideal.</p>
+                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="popover" data-bs-title="Política de envío" data-bs-content="Enviamos a todo el país en 2 a 5 días hábiles. Si tu talla no te queda, hacemos el cambio sin costo."><i class="bi bi-truck"></i> Información de envío</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestañas -->
+                <ul class="nav nav-tabs" id="myTab" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="tab1-tab" data-bs-toggle="tab" href="#tab1" role="tab" aria-controls="tab1" aria-selected="true">Urbanas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="tab2-tab" data-bs-toggle="tab" href="#tab2" role="tab" aria-controls="tab2" aria-selected="false">Running</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="tab3-tab" data-bs-toggle="tab" href="#tab3" role="tab" aria-controls="tab3" aria-selected="false">Deportivas</a>
+                    </li>
+                </ul>
+
+                <div class="tab-content mt-4" id="myTabContent">
+                <div class="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="tab1-tab">
+                    <h2 class="fw-bold mb-3">Zapatillas urbanas</h2>
+                    <div class="row g-3">
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/urbano01.jpg" class="card-img-top" alt="urbano01">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Air Force one</h5>
+                                    <p class="card-text text-muted">Clásica zapatilla blanca de corte bajo y suela gruesa, fácil de combinar con todo.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 200.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Combina con todo"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Air Force one — S/ 200.00" data-detalle="Parte superior blanca de cuero y suela gruesa de goma. Tallas 36 a 44. Uso diario."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4"> 
+                            <div class="card h-100">
+                                <img src="img/urbano02.jpg" class="card-img-top" alt="urbano02">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Campus 00s</h5>
+                                    <p class="card-text text-muted">Gamuza morada con tres franjas negras y suela blanca, un estilo retro lleno de color.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 159.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Estilo retro en gamuza"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Campus 00s — S/ 159.00" data-detalle="Gamuza morada con tres franjas negras y suela blanca. Tallas 36 a 43. Uso casual."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/urbana03.jpg" class="card-img-top" alt="urbano03">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Jordan 3</h5>
+                                    <p class="card-text text-muted">Corte alto en negro con estampado gris y detalles verdes, para quien busca destacar.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 599.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Combina con todo"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Jordan 3 — S/ 599.00" data-detalle="Corte alto en negro con estampado gris y detalles verdes. Tallas 38 a 45. Uso casual."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="tab2-tab">
+                    <h2 class="fw-bold mb-3">Zapatillas running</h2>
+                    <div class="row g-3">
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/running01.jpg" class="card-img-top" alt="running01">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Adidas Response 2 running</h5>
+                                    <p class="card-text text-muted">Zapatilla negra con franjas blancas y suela gruesa, cómoda para entrenar cada día.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 100.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Amortiguación extra en el talón"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Adidas Response 2 running — S/ 100.00" data-detalle="Parte superior negra con franjas blancas y suela gruesa con amortiguación. Tallas 38 a 45. Para entrenar."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/running02.jpg" class="card-img-top" alt="running02">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Adidas Adizero Adios Pro Evo 1</h5>
+                                    <p class="card-text text-muted">Modelo blanco ultraligero de competencia, con franjas negras y suela de alto rebote.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 500.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Diseñada para correr rápido"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Adidas Adizero Adios Pro Evo 1 — S/ 500.00" data-detalle="Modelo blanco de competencia con franjas negras, muy ligero. Tallas 38 a 45. Para carreras rápidas."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/running03.jpg" class="card-img-top" alt="running03">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">On Cloudboom Max</h5>
+                                    <p class="card-text text-muted">Blanca con detalles amarillo lima y suela con cámaras que amortiguan cada pisada.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 299.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Amortiguación en cada paso"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="On Cloudboom Max — S/ 299.00" data-detalle="Blanca con detalles amarillo lima y suela con cámaras. Tallas 38 a 45. Para distancias largas."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab3" role="tabpanel" aria-labelledby="tab3-tab">
+                    <h2 class="fw-bold mb-3">Zapatillas deportivas</h2>
+                    <div class="row g-3">
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/deportiva01.jpg" class="card-img-top" alt="deportiva01">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Nike Streetgato</h5>
+                                    <p class="card-text text-muted">Zapatilla de fútbol sala en tono marrón con logo naranja y suela plana para cancha.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 399.00</span>
+                                        <div>
+                                           <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Para fútbol sala"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Nike Streetgato — S/ 399.00" data-detalle="Marrón con logo naranja y suela plana. Tallas 38 a 44. Para fútbol sala."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/deportiva02.jpg" class="card-img-top" alt="deportiva02">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Nike Air Zoom Mercurial Superfly 10</h5>
+                                    <p class="card-text text-muted">Botín azul con detalles rosados y suela con tapones, pensado para canchas de césped.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 999.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Ligero y de ajuste firme"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Nike Air Zoom Mercurial Superfly 10 — S/ 999.00" data-detalle="Botín azul con detalles rosados y suela con tapones. Tallas 38 a 45. Para fútbol en césped."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-4">
+                            <div class="card h-100">
+                                <img src="img/deportiva03.jpg" class="card-img-top" alt="deportiva03">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title fw-bold">Adidas F50</h5>
+                                    <p class="card-text text-muted">Botín de fútbol en amarillo lima y azul, con tapones para ganar agarre y velocidad.</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="fw-bold text-success">S/ 259.00</span>
+                                        <div>
+                                            <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Con tapones para mayor agarre"><i class="bi bi-info-circle"></i></button>
+                                            <button type="button" class="btn btn-outline-dark btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto" data-producto="Adidas F50 — S/ 259.00" data-detalle="Botín amarillo lima y azul con tapones. Tallas 38 a 45. Para fútbol en césped."><i class="bi bi-card-text"></i> Ficha</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-secondary text-white text-center p-3 mt-5">
+        <i class="bi bi-lightning-charge-fill"></i> KICKzone — Todos los derechos reservados
+    </footer>
+
+    <!-- Modal único: su contenido cambia según el botón "Ficha" que lo abre -->
+    <div class="modal fade" id="modalProducto" tabindex="-1" aria-labelledby="modalProductoLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalProductoLabel">Detalle del producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body"></div>
+                <div class="modal-footer">
+                    <a href="contacto.html" class="btn btn-success"><i class="bi bi-bag-fill"></i> Solicitar pedido</a>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script>
+        // Tooltips
+        const tooltips = [...document.querySelectorAll('[data-bs-toggle="tooltip"]')].map(el => new bootstrap.Tooltip(el))
+
+        // Popover de envío
+        const popovers = [...document.querySelectorAll('[data-bs-toggle="popover"]')].map(el => new bootstrap.Popover(el))
+
+        // Modal: cambia el título y el detalle según el producto elegido
+        const modalProducto = document.getElementById('modalProducto')
+        modalProducto.addEventListener('show.bs.modal', evento => {
+            const boton = evento.relatedTarget
+            modalProducto.querySelector('.modal-title').textContent = boton.getAttribute('data-producto')
+            modalProducto.querySelector('.modal-body').textContent = boton.getAttribute('data-detalle')
+        })
+    </script>
+</body>
+</html>
